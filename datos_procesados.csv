@@ -1,0 +1,61 @@
+id_registro,estacion,turno,carga_raw,temp_raw,consumo_raw,horas_uso,carga_limpia,temp_limpia,consumo_limpio,temp_zscore,consumo_zscore,temp_minmax,consumo_minmax,outlier_temp,outlier_consumo,cluster,segmento
+1,EST-01,Matutino,32.50,24.10,1.45,3.00,32.5000,24.1000,1.4500,-0.4563,-0.5244,0.1699,0.1496,false,false,0,Operacion Ligera (Bajo Consumo)
+2,EST-02,Matutino,41.00,25.30,1.82,3.50,41.0000,25.3000,1.8200,-0.1700,-0.2216,0.2356,0.2254,false,false,0,Operacion Ligera (Bajo Consumo)
+3,EST-03,Matutino,28.40,23.50,1.25,2.50,28.4000,23.5000,1.2500,-0.5995,-0.6881,0.1370,0.1086,false,false,0,Operacion Ligera (Bajo Consumo)
+4,EST-04,Matutino,35.20,24.80,1.60,3.00,35.2000,24.8000,1.6000,-0.2893,-0.4017,0.2082,0.1803,false,false,0,Operacion Ligera (Bajo Consumo)
+5,EST-05,Matutino,45.80,26.00,2.05,4.00,45.8000,26.0000,2.0500,-0.0030,-0.0334,0.2740,0.2725,false,false,0,Operacion Ligera (Bajo Consumo)
+6,EST-06,Matutino,30.10,23.90,1.35,2.50,30.1000,23.9000,1.3500,-0.5041,-0.6062,0.1589,0.1291,false,false,0,Operacion Ligera (Bajo Consumo)
+7,EST-07,Matutino,,24.40,1.52,3.00,36.8000,24.4000,1.5200,-0.3848,-0.4671,0.1863,0.1639,false,false,0,Operacion Ligera (Bajo Consumo)
+8,EST-08,Matutino,38.70,25.10,1.74,3.50,38.7000,25.1000,1.7400,-0.2177,-0.2871,0.2247,0.2090,false,false,0,Operacion Ligera (Bajo Consumo)
+9,EST-09,Matutino,26.90,23.20,1.18,2.00,26.9000,23.2000,1.1800,-0.6711,-0.7453,0.1205,0.0943,false,false,0,Operacion Ligera (Bajo Consumo)
+10,EST-10,Matutino,43.20,25.80,1.95,4.00,43.2000,25.8000,1.9500,-0.0507,-0.1152,0.2630,0.2520,false,false,0,Operacion Ligera (Bajo Consumo)
+11,EST-11,Matutino,34.00,24.50,1.50,3.00,34.0000,24.5000,1.5000,-0.3609,-0.4835,0.1918,0.1598,false,false,0,Operacion Ligera (Bajo Consumo)
+12,EST-12,Matutino,29.50,23.80,1.30,2.50,29.5000,23.8000,1.3000,-0.5279,-0.6471,0.1534,0.1189,false,false,0,Operacion Ligera (Bajo Consumo)
+13,EST-13,Matutino,48.10,26.40,2.15,4.00,48.1000,26.4000,2.1500,0.0925,0.0484,0.2959,0.2930,false,false,0,Operacion Ligera (Bajo Consumo)
+14,EST-14,Matutino,36.80,,1.66,3.50,36.8000,24.8000,1.6600,-0.2893,-0.3526,0.2082,0.1926,false,false,0,Operacion Ligera (Bajo Consumo)
+15,EST-15,Matutino,31.40,24.00,1.40,3.00,31.4000,24.0000,1.4000,-0.4802,-0.5653,0.1644,0.1393,false,false,0,Operacion Ligera (Bajo Consumo)
+16,EST-16,Matutino,40.50,25.50,1.85,3.50,40.5000,25.5000,1.8500,-0.1223,-0.1971,0.2466,0.2316,false,false,0,Operacion Ligera (Bajo Consumo)
+17,EST-17,Matutino,27.30,23.40,1.22,2.50,27.3000,23.4000,1.2200,-0.6234,-0.7126,0.1315,0.1025,false,false,0,Operacion Ligera (Bajo Consumo)
+18,EST-18,Matutino,39.20,25.00,1.78,3.50,39.2000,25.0000,1.7800,-0.2416,-0.2544,0.2192,0.2172,false,false,0,Operacion Ligera (Bajo Consumo)
+19,EST-19,Matutino,33.60,24.30,1.48,3.00,33.6000,24.3000,1.4800,-0.4086,-0.4998,0.1808,0.1557,false,false,0,Operacion Ligera (Bajo Consumo)
+20,EST-20,Matutino,95.00,36.80,4.90,6.50,95.0000,36.8000,4.9000,2.5740,2.2987,0.8658,0.8566,false,false,1,Carga Moderada Estable
+21,EST-01,Vespertino,68.40,29.20,3.10,5.00,68.4000,29.2000,3.1000,0.7606,0.8258,0.4493,0.4877,false,false,1,Carga Moderada Estable
+22,EST-02,Vespertino,74.20,30.50,3.45,5.50,74.2000,30.5000,3.4500,1.0708,1.1122,0.5205,0.5594,false,false,1,Carga Moderada Estable
+23,EST-03,Vespertino,62.00,28.40,2.80,4.50,62.0000,28.4000,2.8000,0.5697,0.5803,0.4055,0.4262,false,false,1,Carga Moderada Estable
+24,EST-04,Vespertino,79.50,31.20,3.70,6.00,79.5000,31.2000,3.7000,1.2378,1.3168,0.5589,0.6107,false,false,1,Carga Moderada Estable
+25,EST-05,Vespertino,71.10,29.80,3.25,5.00,71.1000,29.8000,3.2500,0.9037,0.9485,0.4822,0.5184,false,false,1,Carga Moderada Estable
+26,EST-06,Vespertino,,30.10,3.30,5.50,36.8000,30.1000,3.3000,0.9753,0.9895,0.4986,0.5287,false,false,1,Carga Moderada Estable
+27,EST-07,Vespertino,65.30,28.90,2.95,5.00,65.3000,28.9000,2.9500,0.6890,0.7031,0.4329,0.4570,false,false,1,Carga Moderada Estable
+28,EST-08,Vespertino,82.00,31.80,3.85,6.00,82.0000,31.8000,3.8500,1.3809,1.4395,0.5918,0.6414,false,false,1,Carga Moderada Estable
+29,EST-09,Vespertino,59.80,27.90,2.68,4.50,59.8000,27.9000,2.6800,0.4504,0.4821,0.3781,0.4016,false,false,1,Carga Moderada Estable
+30,EST-10,Vespertino,76.40,30.90,3.55,5.50,76.4000,30.9000,3.5500,1.1662,1.1940,0.5425,0.5799,false,false,1,Carga Moderada Estable
+31,EST-11,Vespertino,70.20,29.50,3.18,5.00,70.2000,29.5000,3.1800,0.8321,0.8913,0.4658,0.5041,false,false,1,Carga Moderada Estable
+32,EST-12,Vespertino,64.70,28.60,2.90,4.50,64.7000,28.6000,2.9000,0.6174,0.6621,0.4164,0.4467,false,false,1,Carga Moderada Estable
+33,EST-13,Vespertino,85.10,32.40,4.02,6.00,85.1000,32.4000,4.0200,1.5241,1.5786,0.6247,0.6762,false,false,1,Carga Moderada Estable
+34,EST-14,Vespertino,73.00,,3.38,5.50,73.0000,24.8000,3.3800,-0.2893,1.0549,0.2082,0.5451,false,false,1,Carga Moderada Estable
+35,EST-15,Vespertino,67.50,29.00,3.05,5.00,67.5000,29.0000,3.0500,0.7128,0.7849,0.4384,0.4775,false,false,1,Carga Moderada Estable
+36,EST-16,Vespertino,78.20,31.00,3.62,6.00,78.2000,31.0000,3.6200,1.1901,1.2513,0.5479,0.5943,false,false,1,Carga Moderada Estable
+37,EST-17,Vespertino,61.40,28.10,2.75,4.50,61.4000,28.1000,2.7500,0.4981,0.5394,0.3890,0.4160,false,false,1,Carga Moderada Estable
+38,EST-18,Vespertino,75.80,30.70,3.50,5.50,75.8000,30.7000,3.5000,1.1185,1.1531,0.5315,0.5697,false,false,1,Carga Moderada Estable
+39,EST-19,Vespertino,69.00,29.40,3.12,5.00,69.0000,29.4000,3.1200,0.8083,0.8422,0.4603,0.4918,false,false,1,Carga Moderada Estable
+40,EST-20,Vespertino,98.50,39.50,5.60,8.00,98.5000,39.2500,5.6000,3.1586,2.8716,1.0000,1.0000,true,false,1,Carga Moderada Estable
+41,EST-01,Nocturno,18.20,21.50,0.85,2.00,18.2000,21.5000,0.8500,-1.0767,-1.0154,0.0274,0.0266,false,false,0,Operacion Ligera (Bajo Consumo)
+42,EST-02,Nocturno,22.00,22.10,0.98,2.00,22.0000,22.1000,0.9800,-0.9336,-0.9090,0.0603,0.0533,false,false,0,Operacion Ligera (Bajo Consumo)
+43,EST-03,Nocturno,15.50,21.00,0.72,1.50,15.5000,21.0000,0.7200,-1.1960,-1.1218,0.0000,0.0000,false,false,0,Operacion Ligera (Bajo Consumo)
+44,EST-04,Nocturno,24.80,22.60,1.10,2.50,24.8000,22.6000,1.1000,-0.8143,-0.8108,0.0877,0.0779,false,false,0,Operacion Ligera (Bajo Consumo)
+45,EST-05,Nocturno,19.40,21.80,0.90,2.00,19.4000,21.8000,0.9000,-1.0051,-0.9745,0.0438,0.0369,false,false,0,Operacion Ligera (Bajo Consumo)
+46,EST-06,Nocturno,21.10,22.00,0.95,2.00,21.1000,22.0000,0.9500,-0.9574,-0.9335,0.0548,0.0471,false,false,0,Operacion Ligera (Bajo Consumo)
+47,EST-07,Nocturno,,21.70,0.88,2.00,36.8000,21.7000,0.8800,-1.0290,-0.9908,0.0384,0.0328,false,false,0,Operacion Ligera (Bajo Consumo)
+48,EST-08,Nocturno,26.30,22.90,1.15,2.50,26.3000,22.9000,1.1500,-0.7427,-0.7699,0.1041,0.0881,false,false,0,Operacion Ligera (Bajo Consumo)
+49,EST-09,Nocturno,16.80,21.20,0.78,1.50,16.8000,21.2000,0.7800,-1.1483,-1.0727,0.0110,0.0123,false,false,0,Operacion Ligera (Bajo Consumo)
+50,EST-10,Nocturno,23.50,22.40,1.05,2.50,23.5000,22.4000,1.0500,-0.8620,-0.8517,0.0767,0.0676,false,false,0,Operacion Ligera (Bajo Consumo)
+51,EST-11,Nocturno,20.00,21.90,0.92,2.00,20.0000,21.9000,0.9200,-0.9813,-0.9581,0.0493,0.0410,false,false,0,Operacion Ligera (Bajo Consumo)
+52,EST-12,Nocturno,17.90,21.40,0.82,1.50,17.9000,21.4000,0.8200,-1.1006,-1.0399,0.0219,0.0205,false,false,0,Operacion Ligera (Bajo Consumo)
+53,EST-13,Nocturno,25.10,22.70,1.12,2.50,25.1000,22.7000,1.1200,-0.7904,-0.7944,0.0932,0.0820,false,false,0,Operacion Ligera (Bajo Consumo)
+54,EST-14,Nocturno,21.80,,0.96,2.00,21.8000,24.8000,0.9600,-0.2893,-0.9254,0.2082,0.0492,false,false,0,Operacion Ligera (Bajo Consumo)
+55,EST-15,Nocturno,18.90,21.60,0.86,2.00,18.9000,21.6000,0.8600,-1.0529,-1.0072,0.0329,0.0287,false,false,0,Operacion Ligera (Bajo Consumo)
+56,EST-16,Nocturno,24.00,22.50,1.08,2.50,24.0000,22.5000,1.0800,-0.8381,-0.8272,0.0822,0.0738,false,false,0,Operacion Ligera (Bajo Consumo)
+57,EST-17,Nocturno,16.20,21.10,0.75,1.50,16.2000,21.1000,0.7500,-1.1722,-1.0972,0.0055,0.0061,false,false,0,Operacion Ligera (Bajo Consumo)
+58,EST-18,Nocturno,22.70,22.30,1.02,2.00,22.7000,22.3000,1.0200,-0.8858,-0.8763,0.0712,0.0615,false,false,0,Operacion Ligera (Bajo Consumo)
+59,EST-19,Nocturno,19.80,21.80,0.91,2.00,19.8000,21.8000,0.9100,-1.0051,-0.9663,0.0438,0.0389,false,false,0,Operacion Ligera (Bajo Consumo)
+60,EST-20,Nocturno,92.00,35.40,4.75,7.00,92.0000,35.4000,4.7500,2.2399,2.1760,0.7890,0.8258,false,false,1,Carga Moderada Estable

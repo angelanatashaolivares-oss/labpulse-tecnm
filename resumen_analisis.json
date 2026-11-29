@@ -1,0 +1,11 @@
+{
+  "temp_raw": {"media": 26.0807, "mediana": 24.8000, "std": 4.3059, "min": 21.0000, "max": 39.5000, "rango": 18.5000, "q1": 22.5000, "q3": 29.2000, "iqr": 6.7000, "lim_inf": 12.4500, "lim_sup": 39.2500},
+  "temp_clean": {"media": 26.0125, "mediana": 24.8000, "std": 4.1910, "min": 21.0000, "max": 39.2500, "rango": 18.2500, "q1": 22.5750, "q3": 29.0500, "iqr": 6.4750, "lim_inf": 12.8625, "lim_sup": 38.7625},
+  "consumo_raw": {"media": 2.0908, "mediana": 1.6300, "std": 1.2220, "min": 0.7200, "max": 5.6000, "rango": 4.8800, "q1": 1.0725, "q3": 3.1050, "iqr": 2.0325, "lim_inf": -1.9762, "lim_sup": 6.1538},
+  "consumo_clean": {"media": 2.0908, "mediana": 1.6300, "std": 1.2220, "min": 0.7200, "max": 5.6000, "rango": 4.8800, "q1": 1.0725, "q3": 3.1050, "iqr": 2.0325, "lim_inf": -1.9762, "lim_sup": 6.1538},
+  "prueba_t": {"t_stat": 7.1772, "gl": 36.37, "p_value": 0.000000, "diff_medias": 1.6300, "ic95_inf": 1.1703, "ic95_sup": 2.0897},
+  "regresion": {"pendiente": 0.2852, "intercepto": -5.3288, "pearson_r": 0.9782, "r2": 0.9569, "p_value": 0.000000},
+  "siluetas": {"k_2": 0.6948, "k_3": 0.5621, "k_4": 0.6100},
+  "mejor_k": 2,
+  "mejor_silueta": 0.6948
+}
